@@ -1,0 +1,31 @@
+{
+  "id": "captains-tool-chest",
+  "title": "CaptainsToolChest",
+  "description": "A modular collection of FoundryVTT tools for Pathfinder 2e and Starfinder 2e.",
+  "version": "0.1.0",
+  "compatibility": {
+    "minimum": "14",
+    "verified": "14.371"
+  },
+  "authors": [
+    {
+      "name": "CaptainIthaka",
+      "url": "https://github.com/CaptainIthaka"
+    }
+  ],
+  "esmodules": [
+    "main.js"
+  ],
+  "relationships": {
+    "systems": [
+      {
+        "id": "pf2e",
+        "type": "system"
+      },
+      {
+        "id": "sf2e",
+        "type": "system"
+      }
+    ]
+  }
+}
