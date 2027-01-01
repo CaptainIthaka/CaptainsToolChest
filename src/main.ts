@@ -1,5 +1,9 @@
-﻿Hooks.once("init", () => {
+﻿import { registerPatrolRecorder } from "./tools/movement/PatrolRecorder";
+
+Hooks.once("init", () => {
     console.log("CaptainsToolChest | Initializing...");
+
+    registerPatrolRecorder();
 });
 
 Hooks.once("ready", () => {
